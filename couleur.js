@@ -7,3 +7,6 @@ function colorVerify(couleur){
     }
 
 }
+console.log(colorVerify('rouge'));
+console.log(colorVerify('bleu'));
+console.log(colorVerify('vert'));
