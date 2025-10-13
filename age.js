@@ -1,8 +1,8 @@
 function calculeAge(age){
     if(age>=18){
-        return "Vous êtes majeur";
+        return "Majeur";
     }else{
-        return "Vous êtes mineur";
+        return "Mineur";
     }
 }
 console.log(calculeAge(20));
